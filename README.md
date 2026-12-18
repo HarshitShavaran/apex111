@@ -12,7 +12,7 @@ A **111-day coding & DSA challenge** exclusively for **1st-year students at ALTA
 
 ## 📊 Current Status
 
-- **Current Day:** Day 4 / 111
+- **Current Day:** Day 5 / 111
 - **Grace Days Used (This Month):** 0 / 1
 - **Tracking Sheet:** [ALTA BASE 111 — Google Sheet](https://docs.google.com/spreadsheets/d/1llWo_C4288sNyb8AbXdv1jmEGbnoavWq/edit?usp=sharing&ouid=107469382477469010804&rtpof=true&sd=true)
 
