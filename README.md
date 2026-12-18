@@ -4,7 +4,7 @@
 
 A **111-day coding & DSA challenge** exclusively for **1st-year students at ALTA School of Technology**. Designed to build a rock-solid foundation—from your very first program to core Data Structures & Algorithms—before unlocking eligibility for **ALTA APEX 151**.
 
-![Progress](https://img.shields.io/badge/Progress-Day%204%20%2F%20111-blue?style=for-the-badge)
+
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![Reward](https://img.shields.io/badge/Summit-ALTA%20APEX%20151-orange?style=for-the-badge)
 
@@ -12,8 +12,7 @@ A **111-day coding & DSA challenge** exclusively for **1st-year students at ALTA
 
 ## 📊 Current Status
 
-- **Current Day:** Day 5 / 111
-- **Grace Days Used (This Month):** 0 / 1
+
 - **Tracking Sheet:** [ALTA BASE 111 — Google Sheet](https://docs.google.com/spreadsheets/d/1llWo_C4288sNyb8AbXdv1jmEGbnoavWq/edit?usp=sharing&ouid=107469382477469010804&rtpof=true&sd=true)
 
 ---
