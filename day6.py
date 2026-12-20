@@ -1,3 +1,6 @@
+# Write a program to find and print the largest of three given numbers using nested if-else. 
+# Input: 4 9 6  Output: 9
+
 nums = []
 while len(nums) < 3:
     user_input = input(f"Enter number {len(nums) + 1} (or remaining numbers separated by space): ")
